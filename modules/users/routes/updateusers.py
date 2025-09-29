@@ -1,8 +1,8 @@
 from fastapi import APIRouter, HTTPException, Header, status
 from typing import Annotated
 from datetime import datetime
-from ..schema.schemas import UserCreate, UserResponse
-from ..db import db_users, get_password_hash
+from modules.users.schema.schemas import UserCreate, UserResponse
+from modules.users.db import db_users, get_password_hash
 
 router = APIRouter()
 
